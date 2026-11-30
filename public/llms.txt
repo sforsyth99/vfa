@@ -1,0 +1,254 @@
+# Victoria Festival of Authors
+
+> An annual literary festival in Victoria, British Columbia, Canada, featuring readings, workshops, and conversations with Canadian and international authors. Run by a Canadian non-profit.
+
+This site is a client-rendered single-page app: fetching a page URL without running JavaScript returns an empty shell. For machine-readable content, use the public WordPress REST API that powers the site (see "Data API" below). Page URLs follow these patterns:
+
+- `/events/{slug}` — a festival event
+- `/people/{slug}` — an author, moderator, or other participant
+- `/books/{slug}` — a book
+- `/interviews/{slug}` — an author interview
+- `/venues/{slug}` — a venue
+
+## Key pages
+
+- [Home](https://victoriafestivalofauthors.ca/): Festival overview, featured events, and latest news
+- [Events](https://victoriafestivalofauthors.ca/events): Full festival schedule with dates, venues, and tickets
+- [Authors](https://victoriafestivalofauthors.ca/authors): Authors, moderators, and other festival participants
+- [Books](https://victoriafestivalofauthors.ca/books): Books by festival authors
+- [Interviews](https://victoriafestivalofauthors.ca/interviews): Q&A interviews with festival authors
+- [Venues](https://victoriafestivalofauthors.ca/venues): Festival venues with addresses and maps
+- [KidsFest 2026](https://victoriafestivalofauthors.ca/kidsfest2026): Programming for young readers and families
+- [Accessibility](https://victoriafestivalofauthors.ca/vfa-accessibility-info): Venue accessibility and accommodations
+
+## Data API
+
+- [REST API root](https://api.victoriafestivalofauthors.ca/wp-json/): WordPress REST API index
+- [Events](https://api.victoriafestivalofauthors.ca/wp-json/wp/v2/festival_events): Festival events (`?slug={slug}` to fetch one)
+- [People](https://api.victoriafestivalofauthors.ca/wp-json/wp/v2/people): Authors and participants
+- [Books](https://api.victoriafestivalofauthors.ca/wp-json/wp/v2/books): Books
+- [Interviews](https://api.victoriafestivalofauthors.ca/wp-json/wp/v2/interviews): Author interviews
+- [Venues](https://api.victoriafestivalofauthors.ca/wp-json/wp/v2/venues): Venues
+- [Sitemap](https://victoriafestivalofauthors.ca/sitemap.xml): Every public URL on the site
+
+## Events
+
+- [Like the back of my hand](https://victoriafestivalofauthors.ca/events/like-the-back-of-my-hand)
+- [Unbound Desires – A night of Heated Rivalry](https://victoriafestivalofauthors.ca/events/unbound-desires-a-night-of-heated-rivalry)
+- [Beyond Gratitude](https://victoriafestivalofauthors.ca/events/beyond-gratitude)
+- [Stories in Relation](https://victoriafestivalofauthors.ca/events/stories-in-relation)
+- [Ekphrastic Writing Workshop](https://victoriafestivalofauthors.ca/events/ekphrastic-writing-workshop)
+- [In Conversation with Suzanne Simard and Rande Cook](https://victoriafestivalofauthors.ca/events/in-conversation-with-suzanne-simard-and-rande-cook)
+- [How stories breathe](https://victoriafestivalofauthors.ca/events/how-stories-breathe)
+- [Transformation and Translation](https://victoriafestivalofauthors.ca/events/transformation-and-translation)
+- [Beyond Witness: Poetry & the Living World](https://victoriafestivalofauthors.ca/events/beyond-witness-poetry-the-living-world)
+- [Writing our Relationships with Place and Non-Human Kin](https://victoriafestivalofauthors.ca/events/writing-our-relationships-with-place-and-non-human-kin)
+- [Story Sparks: Meet your main character (Ages 8 – 12)](https://victoriafestivalofauthors.ca/events/story-sparks-meet-your-main-character-ages-8-12)
+- [Speedy Stories: Five ways to jumpstart your writing (ages 12 – 15)](https://victoriafestivalofauthors.ca/events/speedy-stories-five-ways-to-jumpstart-your-writing-ages-12-15)
+- [Listen to the Land Forest Walk](https://victoriafestivalofauthors.ca/events/listen-to-the-land-forest-walk)
+- [Amusement Dark: Three Novels](https://victoriafestivalofauthors.ca/events/amusement-dark-three-novels)
+- [Going Under the Words: The Art and Craft of Revising](https://victoriafestivalofauthors.ca/events/going-under-the-words-the-art-and-craft-of-revising)
+- [Can Art Save the Birds?](https://victoriafestivalofauthors.ca/events/can-art-save-the-birds)
+- [In Conversation: Nahlah Ayed with Leilani Farha](https://victoriafestivalofauthors.ca/events/in-conversation-nahlah-ayed-with-leilani-farha)
+- [In Conversation with Ruth Ozeki](https://victoriafestivalofauthors.ca/events/in-conversation-with-ruth-ozeki)
+- [Forest Poet/Tree Walk](https://victoriafestivalofauthors.ca/events/forest-poet-tree-walk)
+- [KidsFest – Meet the Authors](https://victoriafestivalofauthors.ca/events/kidsfest-meet-the-authors)
+- [In conversation with Emily St. John Mandel](https://victoriafestivalofauthors.ca/events/in-conversation-with-emily-st-john-mandel)
+
+## People
+
+- [Paul Walde](https://victoriafestivalofauthors.ca/people/paul-walde)
+- [Christina Shah](https://victoriafestivalofauthors.ca/people/christina-shah)
+- [Carmen Rodríguez de France](https://victoriafestivalofauthors.ca/people/carmen-rodriguez-de-france)
+- [Kyeren Regehr](https://victoriafestivalofauthors.ca/people/kyeren-regehr)
+- [Danielle McKechnie](https://victoriafestivalofauthors.ca/people/danielle-mckechnie)
+- [Rande Cook](https://victoriafestivalofauthors.ca/people/rande-cook)
+- [Christine Walde](https://victoriafestivalofauthors.ca/people/christine-walde)
+- [Yvonne Blomer](https://victoriafestivalofauthors.ca/people/yvonne-blomer)
+- [Shaena Lambert](https://victoriafestivalofauthors.ca/people/shaena-lambert)
+- [Nahlah Ayed](https://victoriafestivalofauthors.ca/people/nahlah-ayed)
+- [Matthew J Trafford](https://victoriafestivalofauthors.ca/people/matthew-j-trafford)
+- [Amy Reiswig](https://victoriafestivalofauthors.ca/people/amy-reiswig)
+- [Danielle Geller](https://victoriafestivalofauthors.ca/people/danielle-geller)
+- [Iain Higgins](https://victoriafestivalofauthors.ca/people/iain-higgins)
+- [Michael Nicoll Yahgulanaas](https://victoriafestivalofauthors.ca/people/michael-nicoll-yahgulanaas)
+- [Samantha Beynon](https://victoriafestivalofauthors.ca/people/samantha-beynon)
+- [Shazia Hafiz Ramji](https://victoriafestivalofauthors.ca/people/shazia-hafiz-ramji)
+- [Danny Ramadan](https://victoriafestivalofauthors.ca/people/danny-ramadan)
+- [Lasänmą](https://victoriafestivalofauthors.ca/people/lasanma)
+- [Jordan Abel](https://victoriafestivalofauthors.ca/people/jordan-abel)
+- [Brandi Bird](https://victoriafestivalofauthors.ca/people/brandi-bird)
+- [Avis Blackbird](https://victoriafestivalofauthors.ca/people/avis-blackbird)
+- [Sara Cassidy](https://victoriafestivalofauthors.ca/people/sara-cassidy)
+- [Courtney DeFriend](https://victoriafestivalofauthors.ca/people/courtney-defriend)
+- [Sadiqa de Meijer](https://victoriafestivalofauthors.ca/people/sadiqa-de-meijer)
+- [Laurie Elmquist](https://victoriafestivalofauthors.ca/people/laurie-elmquist)
+- [Kirstie Hudson](https://victoriafestivalofauthors.ca/people/kirstie-hudson)
+- [Cheryl Isbister](https://victoriafestivalofauthors.ca/people/cheryl-isbister)
+- [Katłįà Lafferty](https://victoriafestivalofauthors.ca/people/katlia-lafferty)
+- [Doretta Lau](https://victoriafestivalofauthors.ca/people/doretta-lau)
+- [Garth Martens](https://victoriafestivalofauthors.ca/people/garth-martens)
+- [Kristy McLeod](https://victoriafestivalofauthors.ca/people/kristy-mcleod)
+- [Amanda Peters](https://victoriafestivalofauthors.ca/people/amanda-peters)
+- [Anakana Schofield](https://victoriafestivalofauthors.ca/people/anakana-schofield)
+- [Suzanne Simard](https://victoriafestivalofauthors.ca/people/suzanne-simard)
+- [Neil Surkan](https://victoriafestivalofauthors.ca/people/neil-surkan)
+- [Kim Trainor](https://victoriafestivalofauthors.ca/people/kim-trainor)
+- [Danielle Hubbard](https://victoriafestivalofauthors.ca/people/danielle-hubbard)
+- [Kamal Al-Solaylee](https://victoriafestivalofauthors.ca/people/kamal-al-solaylee)
+- [Don Gunn](https://victoriafestivalofauthors.ca/people/don-gunn)
+- [Daniel Zomparelli](https://victoriafestivalofauthors.ca/people/daniel-zomparelli)
+- [jenny heijun wills](https://victoriafestivalofauthors.ca/people/jenny-heijun-wills)
+- [Briony Penn](https://victoriafestivalofauthors.ca/people/briony-penn)
+- [Norma Dunning](https://victoriafestivalofauthors.ca/people/norma-dunning)
+- [Lexi LaFleur Brown](https://victoriafestivalofauthors.ca/people/lexi-lafleur-brown)
+- [francesca ekwuyasi](https://victoriafestivalofauthors.ca/people/francesca-ekwuyasi)
+- [Frankie Scott](https://victoriafestivalofauthors.ca/people/frankie-scott)
+- [Sky Bellefleur](https://victoriafestivalofauthors.ca/people/sky-bellefleur)
+- [Ruth Ozeki](https://victoriafestivalofauthors.ca/people/ruth-ozeki)
+- [Yiling Wang](https://victoriafestivalofauthors.ca/people/yiling-wang)
+- [Leilani Farha](https://victoriafestivalofauthors.ca/people/leilani-farha)
+- [Elizabeth Philips](https://victoriafestivalofauthors.ca/people/elizabeth-philips)
+- [Zoe Dickinson](https://victoriafestivalofauthors.ca/people/zoe-dickinson)
+- [Karin Cope](https://victoriafestivalofauthors.ca/people/karin-cope)
+- [Mark Leiren-Young](https://victoriafestivalofauthors.ca/people/mark-leiren-young)
+- [Hannalora Leavitt](https://victoriafestivalofauthors.ca/people/hannalora-leavitt)
+- [Andrea Fritz](https://victoriafestivalofauthors.ca/people/andrea-fritz)
+- [Monique Gray Smith](https://victoriafestivalofauthors.ca/people/monique-gray-smith)
+- [Neil Griffin](https://victoriafestivalofauthors.ca/people/neil-griffin)
+- [Robin Stevenson](https://victoriafestivalofauthors.ca/people/robin-stevenson)
+- [Natalie Southworth](https://victoriafestivalofauthors.ca/people/natalie-southworth)
+- [Jackie Morris](https://victoriafestivalofauthors.ca/people/jackie-morris)
+- [Jess Housty](https://victoriafestivalofauthors.ca/people/jess-housty)
+- [Haley Healey](https://victoriafestivalofauthors.ca/people/haley-healey)
+- [Ann Nightingale](https://victoriafestivalofauthors.ca/people/ann-nightingale)
+- [Troy Wilson](https://victoriafestivalofauthors.ca/people/troy-wilson)
+- [Nicholas Bradley](https://victoriafestivalofauthors.ca/people/nicholas-bradley)
+- [Emily St. John Mandel](https://victoriafestivalofauthors.ca/people/emily-st-john-mandel)
+
+## Books
+
+- [The Typing Lady](https://victoriafestivalofauthors.ca/books/the-typing-lady)
+- [Dog Flowers](https://victoriafestivalofauthors.ca/books/dog-flowers)
+- [Butter Honey Pig Bread](https://victoriafestivalofauthors.ca/books/butter-honey-pig-bread)
+- [The Seabird Trials](https://victoriafestivalofauthors.ca/books/the-seabird-trials)
+- [This Changes Everything](https://victoriafestivalofauthors.ca/books/this-changes-everything)
+- [Birds of a Feather](https://victoriafestivalofauthors.ca/books/birds-of-a-feather)
+- [Chasing Summer](https://victoriafestivalofauthors.ca/books/chasing-summer)
+- [Evening the Score](https://victoriafestivalofauthors.ca/books/evening-the-score)
+- [Naoyak](https://victoriafestivalofauthors.ca/books/naoyak)
+- [Mother Earth Is Our Elder](https://victoriafestivalofauthors.ca/books/mother-earth-is-our-elder)
+- [Decolonization and Me](https://victoriafestivalofauthors.ca/books/decolonization-and-me)
+- [What seas sing through our bones](https://victoriafestivalofauthors.ca/books/what-seas-sing-through-our-bones)
+- [A Hug on the Wind](https://victoriafestivalofauthors.ca/books/a-hug-on-the-wind)
+- [One Ocean](https://victoriafestivalofauthors.ca/books/one-ocean)
+- [Woolly Dog Warms His Family](https://victoriafestivalofauthors.ca/books/woolly-dog-warms-his-family)
+- [Lightning in Our Roots](https://victoriafestivalofauthors.ca/books/lightning-in-our-roots)
+- [Qaf’s People](https://victoriafestivalofauthors.ca/books/qafs-people)
+- [Super Castle Fun Park](https://victoriafestivalofauthors.ca/books/super-castle-fun-park)
+- [The Lost Haida Manga](https://victoriafestivalofauthors.ca/books/the-lost-haida-manga)
+- [Everything and Nothing At All](https://victoriafestivalofauthors.ca/books/everything-and-nothing-at-all)
+- [The Lantern and the Night Moths](https://victoriafestivalofauthors.ca/books/the-lantern-and-the-night-moths)
+- [Blue thinks itself within me](https://victoriafestivalofauthors.ca/books/blue-thinks-itself-within-me)
+- [Empties](https://victoriafestivalofauthors.ca/books/empties)
+- [The Book of Jupiter](https://victoriafestivalofauthors.ca/books/the-book-of-jupiter)
+- [There’s Always More to Say](https://victoriafestivalofauthors.ca/books/theres-always-more-to-say)
+- [Sharing the Light](https://victoriafestivalofauthors.ca/books/sharing-the-light)
+- [When the Forest Breathes](https://victoriafestivalofauthors.ca/books/when-the-forest-breathes)
+- [Library of Brothel](https://victoriafestivalofauthors.ca/books/library-of-brothel)
+- [The Birthing Tree](https://victoriafestivalofauthors.ca/books/the-birthing-tree)
+- [The Book of Birds](https://victoriafestivalofauthors.ca/books/the-book-of-birds)
+- [Who Else in the Dark Headed There](https://victoriafestivalofauthors.ca/books/who-else-in-the-dark-headed-there)
+- [All About Us](https://victoriafestivalofauthors.ca/books/all-about-us)
+- [We Are Underlings](https://victoriafestivalofauthors.ca/books/we-are-underlings)
+- [Spruce to Cedar](https://victoriafestivalofauthors.ca/books/spruce-to-cedar)
+- [Air Heist](https://victoriafestivalofauthors.ca/books/air-heist)
+- [Just a Minute](https://victoriafestivalofauthors.ca/books/just-a-minute)
+- [The Electrocutionist](https://victoriafestivalofauthors.ca/books/the-electrocutionist)
+- [How to Nourish a Cannibal](https://victoriafestivalofauthors.ca/books/how-to-nourish-a-cannibal)
+- [Huxley’s Island Adventure](https://victoriafestivalofauthors.ca/books/huxleys-island-adventure)
+- [Endings](https://victoriafestivalofauthors.ca/books/endings)
+- [Housing Inc.](https://victoriafestivalofauthors.ca/books/housing-inc)
+- [Lila Makes a Monster](https://victoriafestivalofauthors.ca/books/lila-makes-a-monster)
+- [Staff Picks for Invertebrates](https://victoriafestivalofauthors.ca/books/staff-picks-for-invertebrates)
+- [The Land Remembers](https://victoriafestivalofauthors.ca/books/the-land-remembers)
+- [The Time of the Great Singing](https://victoriafestivalofauthors.ca/books/the-time-of-the-great-singing)
+- [Star Sailor, The Story of Words](https://victoriafestivalofauthors.ca/books/star-sailor-the-story-of-words)
+- [Pitiful](https://victoriafestivalofauthors.ca/books/pitiful)
+- [Return](https://victoriafestivalofauthors.ca/books/return)
+- [Dad Era](https://victoriafestivalofauthors.ca/books/dad-era)
+- [Still Friends](https://victoriafestivalofauthors.ca/books/still-friends)
+- [Exit Party](https://victoriafestivalofauthors.ca/books/exit-party)
+
+## Interviews
+
+- [Q&A with Danielle Geller](https://victoriafestivalofauthors.ca/interviews/qa-with-danielle-geller)
+- [Q&A with Leilani Farha](https://victoriafestivalofauthors.ca/interviews/qa-with-leilani-farha)
+- [Q&A with Lasänmą](https://victoriafestivalofauthors.ca/interviews/qa-with-lasanma)
+- [Q&A with Danielle Hubbard](https://victoriafestivalofauthors.ca/interviews/qa-with-danielle-hubbard)
+- [Q&A with Cheryl Isbister](https://victoriafestivalofauthors.ca/interviews/qa-with-cheryl-isbister)
+- [Q&A with Laurie Elmquist](https://victoriafestivalofauthors.ca/interviews/qa-with-laurie-elmquist)
+- [Q&A with Courtney Defriend](https://victoriafestivalofauthors.ca/interviews/qa-with-courtney-defriend)
+- [Q&A with Jordan Abel](https://victoriafestivalofauthors.ca/interviews/qa-with-jordan-abel)
+- [Q&A with Ruth Ozeki](https://victoriafestivalofauthors.ca/interviews/qa-with-ruth-ozeki)
+- [Q&A with Danielle McKechnie](https://victoriafestivalofauthors.ca/interviews/qa-with-danielle-mckechnie)
+- [Q&A with Doretta Lau](https://victoriafestivalofauthors.ca/interviews/qa-with-doretta-lau)
+- [Q&A with Kim Trainor](https://victoriafestivalofauthors.ca/interviews/qa-with-kim-trainor)
+- [Q&A with Yilin Wang](https://victoriafestivalofauthors.ca/interviews/qa-with-yilin-wang)
+- [Q&A with Sara Cassidy](https://victoriafestivalofauthors.ca/interviews/qa-with-sara-cassidy)
+- [Q&A with Sky Bellefleur](https://victoriafestivalofauthors.ca/interviews/qa-with-sky-bellefleur)
+- [Q&A with francesca ekwuyasi](https://victoriafestivalofauthors.ca/interviews/qa-with-francesca-ekwuyasi)
+- [Q&A with Anakana Schofield](https://victoriafestivalofauthors.ca/interviews/qa-with-anakana-schofield)
+- [Q&A with Frankie Scott](https://victoriafestivalofauthors.ca/interviews/qa-with-frankie-scott)
+- [Q&A with jenny heijun wills](https://victoriafestivalofauthors.ca/interviews/qa-with-jenny-heijun-wills)
+- [Q&A with Jess Housty](https://victoriafestivalofauthors.ca/interviews/qa-with-jess-housty)
+- [Q&A with Katłı̨̀ą](https://victoriafestivalofauthors.ca/interviews/qa-with-katli%cc%a8a)
+- [Q&A with Briony Penn](https://victoriafestivalofauthors.ca/interviews/qa-with-briony-penn)
+- [Daniel Zomparelli](https://victoriafestivalofauthors.ca/interviews/daniel-zomparelli)
+- [Q&A with Kristy McLeod](https://victoriafestivalofauthors.ca/interviews/qa-with-kristy-mcleod)
+- [Q&A with Don Gunn](https://victoriafestivalofauthors.ca/interviews/qa-with-don-gunn)
+- [Q&A with Lexi LaFleur Brown](https://victoriafestivalofauthors.ca/interviews/qa-with-lexi-lafleur-brown)
+- [Q&A with Sadiqa de Meijer](https://victoriafestivalofauthors.ca/interviews/qa-with-sadiqa-de-meijer)
+- [Andrea Fritz](https://victoriafestivalofauthors.ca/interviews/andrea-fritz)
+- [Q&A with Kirstie Hudson](https://victoriafestivalofauthors.ca/interviews/qa-with-kirstie-hudson)
+- [Q&A with Kamal Al-Solaylee](https://victoriafestivalofauthors.ca/interviews/qa-with-kamal-al-solaylee)
+- [Q&A with Avis Blackbird](https://victoriafestivalofauthors.ca/interviews/qa-with-avis-blackbird)
+- [Q&A with Garth Martens](https://victoriafestivalofauthors.ca/interviews/qa-with-garth-martens)
+- [Q&A with Robin Stevenson](https://victoriafestivalofauthors.ca/interviews/qa-with-robin-stevenson)
+- [Q&A with Robin Stevenson](https://victoriafestivalofauthors.ca/interviews/qa-with-robin-stevenson-2)
+- [Q&A with Jackie Morris](https://victoriafestivalofauthors.ca/interviews/qa-with-jackie-morris)
+- [Q&A with Neil Surkan](https://victoriafestivalofauthors.ca/interviews/qa-with-neil-surkan)
+- [Q&A with Michael Nicoll Yahgulanaas](https://victoriafestivalofauthors.ca/interviews/qa-with-michael-nicoll-yahgulanaas)
+- [Q&A with Norma Dunning](https://victoriafestivalofauthors.ca/interviews/qa-with-norma-dunning)
+- [Q&A with Mark Leiren-Young](https://victoriafestivalofauthors.ca/interviews/qa-with-mark-leiren-young)
+- [Q&A with Hannalora Leavitt](https://victoriafestivalofauthors.ca/interviews/qa-with-hannalora-leavitt)
+- [Q&A with Elizabeth Philips](https://victoriafestivalofauthors.ca/interviews/qa-with-elizabeth-philips)
+- [Q&A with Natalie Southworth](https://victoriafestivalofauthors.ca/interviews/qa-with-natalie-southworth)
+- [Q&A with Karin Cope](https://victoriafestivalofauthors.ca/interviews/qa-with-karin-cope)
+- [Q&A with Neil Griffin](https://victoriafestivalofauthors.ca/interviews/qa-with-neil-griffin)
+- [Q&A with Monique Gray Smith](https://victoriafestivalofauthors.ca/interviews/qa-with-monique-gray-smith)
+- [Q&A with Zoe Dickinson](https://victoriafestivalofauthors.ca/interviews/qa-with-zoe-dickinson)
+- [Q&A with Haley Healey](https://victoriafestivalofauthors.ca/interviews/qa-with-haley-healey)
+- [Q&A with Troy Wilson](https://victoriafestivalofauthors.ca/interviews/qa-with-troy-wilson)
+- [Q&A with Emily St. John Mandel](https://victoriafestivalofauthors.ca/interviews/qa-with-emily-st-john-mandel)
+
+## Venues
+
+- [Camosun College Makerspace](https://victoriafestivalofauthors.ca/venues/camosun-college-makerspace)
+- [Open Space](https://victoriafestivalofauthors.ca/venues/open-space)
+- [Langham Court Theatre](https://victoriafestivalofauthors.ca/venues/langham-court-theatre)
+- [Art Gallery of Greater Victoria](https://victoriafestivalofauthors.ca/venues/art-gallery-of-greater-victoria)
+- [W̱MÍYEŦEN Nature Sanctuary](https://victoriafestivalofauthors.ca/venues/w%cc%b1miyeten-nature-sanctuary)
+- [Fernwood Community Center](https://victoriafestivalofauthors.ca/venues/fernwood-community-center)
+- [Dave Dunnet Theatre](https://victoriafestivalofauthors.ca/venues/dave-dunnet-theatre)
+
+## Optional
+
+- [Who We Are](https://victoriafestivalofauthors.ca/who-we-are): Staff, board, and organization
+- [What We Do](https://victoriafestivalofauthors.ca/what-we-do): Mission and programs
+- [History](https://victoriafestivalofauthors.ca/history): History of the festival
+- [Strategic Plan](https://victoriafestivalofauthors.ca/strategic-plan): Organizational strategic plan
+- [Contact Us](https://victoriafestivalofauthors.ca/contact-us): How to reach the festival
+- [Volunteer](https://victoriafestivalofauthors.ca/become-a-volunteer): Volunteer opportunities
+- [Sponsor Us](https://victoriafestivalofauthors.ca/sponsor-us): Sponsorship information
+- [Archives](https://victoriafestivalofauthors.ca/archives): Past festival content

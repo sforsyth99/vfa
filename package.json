@@ -6,8 +6,9 @@
   "packageManager": "pnpm@12.5.1",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-sitemap.mjs && tsc -b && vite build",
+    "build": "node scripts/generate-sitemap.mjs && node scripts/generate-llms-txt.mjs && tsc -b && vite build",
     "build:app": "vite build",
+    "generate-llms-txt": "node scripts/generate-llms-txt.mjs",
     "generate-sitemap": "node scripts/generate-sitemap.mjs",
     "lint": "eslint .",
     "format": "prettier --write .",
