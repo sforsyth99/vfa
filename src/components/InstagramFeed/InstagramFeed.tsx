@@ -1,5 +1,7 @@
 import { useIntl } from 'react-intl';
 import { useGetInstagramFeed } from '../../api/instagram/useGetInstagramFeed';
+import { getPostImage, type PostImage } from '../../api/instagram/getPostImage';
+import type { InstagramPost } from '../../api/instagram/instagramTypes';
 import { track } from '../../utils/analytics';
 import { SkeletonBlock } from '../Skeleton/Skeleton';
 import styles from './InstagramFeed.module.css';
@@ -21,7 +23,11 @@ export function InstagramFeed() {
     );
   if (isError || !data?.posts?.length) return null;
 
-  const posts = data.posts.slice(0, 3);
+  const posts = data.posts
+    .map((post) => ({ post, image: getPostImage(post) }))
+    .filter((entry): entry is { post: InstagramPost; image: PostImage } => !!entry.image)
+    .slice(0, 3);
+  if (!posts.length) return null;
   const profileUrl = `https://www.instagram.com/${data.username}/`;
 
   return (
@@ -30,7 +36,7 @@ export function InstagramFeed() {
         {intl.formatMessage({ id: 'instagram.heading' })}
       </h2>
       <ul className={styles.grid}>
-        {posts.map((post) => {
+        {posts.map(({ post, image }) => {
           const captionSnippet = post.caption?.slice(0, 100) ?? '';
           return (
             <li key={post.id}>
@@ -48,7 +54,9 @@ export function InstagramFeed() {
                 }
               >
                 <img
-                  src={post.mediaUrl}
+                  src={image.src}
+                  srcSet={image.srcSet}
+                  sizes={image.srcSet ? '(min-width: 1600px) 520px, 33vw' : undefined}
                   alt=""
                   aria-hidden="true"
                   className={styles.image}
